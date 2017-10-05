@@ -13,4 +13,4 @@ Philadelphia:
 
 Chicago:
 - [https://www.cityofchicago.org/city/en/narr/foia/data_disclaimer.html](https://www.cityofchicago.org/city/en/narr/foia/data_disclaimer.html)
-    - Notes that users must also "[c]omply with any additional Terms of Use set forth by the City agency or department providing data...including, without limitation, requirements to include additional citations or disclaimers at the site where the application can be accessed or downloaded."      
+    - Notes that users using data to create applications must also "[c]omply with any additional Terms of Use set forth by the City agency or department providing data...including, without limitation, requirements to include additional citations or disclaimers at the site where the application can be accessed or downloaded."      
