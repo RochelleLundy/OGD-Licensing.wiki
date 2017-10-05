@@ -1,0 +1,3 @@
+- [https://publicsectordigest.com/2016-open-cities-index-top-20-results](https://publicsectordigest.com/2016-open-cities-index-top-20-results)
+- [http://www.opennorth.ca/2012/09/19/lessons-from-represent-licenses.html](http://www.opennorth.ca/2012/09/19/lessons-from-represent-licenses.html)  (brief discussion of licensing in Canadian data portals)
+- Custom licenses at national, provincial &amp; municipal levels
