@@ -2,7 +2,8 @@ General:
 - [https://theodi.org/blog/the-proliferation-of-open-government-licences](https://theodi.org/blog/the-proliferation-of-open-government-licences)
 
 UK:
-- [http://www.nationalarchives.gov.uk/information-management/re-using-public-sector-information/uk-government-licensing-framework/](http://www.nationalarchives.gov.uk/information-management/re-using-public-sector-information/uk-government-licensing-framework/)
+- [http://www.nationalarchives.gov.uk/information-management/re-using-public-sector-information/uk-government-licensing-framework/open-government-licence/](http://www.nationalarchives.gov.uk/information-management/re-using-public-sector-information/uk-government-licensing-framework/open-government-licence/)
+- Example of custom license with explicit statement of compatibility with specific CC licenses
 
 France:
 - [https://www.data.gouv.fr/fr/licences](https://www.data.gouv.fr/fr/licences)
