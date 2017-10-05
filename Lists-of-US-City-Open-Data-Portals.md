@@ -1,0 +1,3 @@
+- Sunlight Foundation - [https://github.com/sunlightpolicy/opendata/blob/master/USlocalopendataportals.csv](https://github.com/sunlightpolicy/opendata/blob/master/USlocalopendataportals.csv)  (includes city, county and other local portals)
+- Forbes magazine list - [https://www.forbes.com/sites/metabrown/2017/06/30/quick-links-to-municipal-open-data-portals-for-85-us-cities/#2695b6a82290](https://www.forbes.com/sites/metabrown/2017/06/30/quick-links-to-municipal-open-data-portals-for-85-us-cities/#2695b6a82290)
+- Data.gov list of city data publishers - [https://catalog.data.gov/dataset?organization\_type=City+Government#sec-organization](https://catalog.data.gov/dataset?organization_type=City+Government#sec-organization)
